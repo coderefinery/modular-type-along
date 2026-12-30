@@ -35,8 +35,7 @@ recommendations and arrive at:
 
   ::::{group-tab} R
     Work in progress. You can
-    [help us](https://github.com/coderefinery/modular-type-along/issues/40)
-    by contributing or improving an R solution.
+    [contribute or improve an R solution on GitHub (issue #40)](https://github.com/coderefinery/modular-type-along/issues/40).
   ::::
 :::::
 

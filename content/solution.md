@@ -47,8 +47,7 @@ recommendations and arrive at:
 
   ::::{group-tab} R
     Work in progress. You can
-    [help us](https://github.com/coderefinery/modular-type-along/issues/40)
-    by contributing or improving an R solution.
+    [contribute or improve an R solution on GitHub (issue #40)](https://github.com/coderefinery/modular-type-along/issues/40).
   ::::
 :::::
 
@@ -71,8 +70,7 @@ recommendations and arrive at:
 
   ::::{group-tab} R
     Work in progress. You can
-    [help us](https://github.com/coderefinery/modular-type-along/issues/40)
-    by contributing or improving an R solution.
+    [contribute or improve an R solution on GitHub (issue #40)](https://github.com/coderefinery/modular-type-along/issues/40).
   ::::
 :::::
 
@@ -89,8 +87,7 @@ recommendations and arrive at:
 
   ::::{group-tab} R
     Work in progress. You can
-    [help us](https://github.com/coderefinery/modular-type-along/issues/40)
-    by contributing or improving an R solution.
+    [contribute or improve an R solution on GitHub (issue #40)](https://github.com/coderefinery/modular-type-along/issues/40).
   ::::
 :::::
 
@@ -122,8 +119,7 @@ defined outside the function and hence there are **side-effects**.
 
   ::::{group-tab} R
     Work in progress. You can
-    [help us](https://github.com/coderefinery/modular-type-along/issues/40)
-    by contributing or improving an R solution.
+    [contribute or improve an R solution on GitHub (issue #40)](https://github.com/coderefinery/modular-type-along/issues/40).
   ::::
 :::::
 
@@ -153,6 +149,7 @@ when using a code editor with a static checker (instructor can demonstrate
 this by first introducing a main function, then detecting problems, then
 fixing the problems):
 :::{figure} undefined.png
+:alt: Screenshot of a Vim editor with the Ruff linter highlighting four undefined-name errors for data_month and month inside the plot function and one unused-variable warning for data_month inside main.
 
 After we have tucked the "main" code under a main function, an editor with
 linter/checker enabled highlights undefined names and variables which are
@@ -172,8 +169,7 @@ We then improve towards:
 
   ::::{group-tab} R
     Work in progress. You can
-    [help us](https://github.com/coderefinery/modular-type-along/issues/40)
-    by contributing or improving an R solution.
+    [contribute or improve an R solution on GitHub (issue #40)](https://github.com/coderefinery/modular-type-along/issues/40).
   ::::
 :::::
 
@@ -199,8 +195,7 @@ In this section we look at how to apply [the testing lesson](https://coderefiner
 
   ::::{group-tab} R
     Work in progress. You can
-    [help us](https://github.com/coderefinery/modular-type-along/issues/40)
-    by contributing or improving an R solution.
+    [contribute or improve an R solution on GitHub (issue #40)](https://github.com/coderefinery/modular-type-along/issues/40).
   ::::
 :::::
 
@@ -231,8 +226,7 @@ In this section we look at how to apply [the testing lesson](https://coderefiner
 
   ::::{group-tab} R
     Work in progress. You can
-    [help us](https://github.com/coderefinery/modular-type-along/issues/40)
-    by contributing or improving an R solution.
+    [contribute or improve an R solution on GitHub (issue #40)](https://github.com/coderefinery/modular-type-along/issues/40).
   ::::
 :::::
 
@@ -252,4 +246,4 @@ In this section we look at how to apply [the testing lesson](https://coderefiner
   questions and exercises.
 - It is easier and more fun to teach this as a pair with somebody else where
   one person can type and the other person helps watching the questions and
-  commends and relays them to the co-instructor.
+  comments and relays them to the co-instructor.
