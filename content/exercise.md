@@ -11,7 +11,7 @@
 ## Discussion track
 
 We share these questions in a common collaborative document:
-```
+```text
 A. What does "modular code development" mean for you?
 B. What best practices can you recommend to arrive at well structured,
    modular code in your favourite programming language?

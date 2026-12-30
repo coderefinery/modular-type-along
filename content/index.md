@@ -12,9 +12,11 @@ Image to get started:
 ## Timing overview
 
 :::{csv-table}
+:header-rows: 1
 :widths: auto
 :delim: ;
 
+Duration ; Activity
 20 min ; {doc}`starting-point`
 20 min ; {doc}`exercise`
 10 min ; Discussion
